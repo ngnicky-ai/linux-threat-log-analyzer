@@ -1,0 +1,25 @@
+# .NET / Visual Studio build outputs
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+
+# Published / release archives
+publish/
+release/
+*.zip
+*.7z
+
+# Forensic reports / local snapshots
+forensic_report*.html
+linux_threat_report*.html
+linux_threats*.csv
+snapshot_*/
+
+# OS files
+Thumbs.db
+.DS_Store
+Desktop.ini
